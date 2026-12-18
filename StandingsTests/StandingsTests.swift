@@ -6,7 +6,7 @@ import UIKit
 @testable import Standings
 
 @MainActor
-struct StandingsFeatureTests {
+struct StandingsTests {
     @Test
     func bundledJSONDecodesAndMapsRowsByPosition() throws {
         let document = try StandingsDocument.load()
@@ -101,7 +101,7 @@ struct StandingsFeatureTests {
         let rows = [
             StandingRow(
                 id: 1,
-                cells: ["1", "A very long club name", "25", "W D L W D"]
+                cells: ["1", "A very long club name", "123456789", "W D L W D"]
             )
         ]
         let bodyFont = UIFont.systemFont(ofSize: 12)
@@ -117,13 +117,21 @@ struct StandingsFeatureTests {
         let expectedPositionWidth = (10...99)
             .map { ($0.description as NSString).size(withAttributes: [.font: bodyFont]).width }
             .max() ?? 0
-        let expectedCommonWidth = max(
+        let expectedCommonHeaderWidth = max(
             StandingsLayout.minimumColumnWidth,
             ceil(
                 ("MP" as NSString).size(withAttributes: [.font: headerFont]).width
                     + StandingsLayout.columnHorizontalPadding
             )
         )
+        let expectedCommonValueWidth = max(
+            StandingsLayout.minimumColumnWidth,
+            ceil(
+                ("123456789" as NSString).size(withAttributes: [.font: bodyFont]).width
+                    + StandingsLayout.columnHorizontalPadding
+            )
+        )
+        let expectedCommonWidth = max(expectedCommonHeaderWidth, expectedCommonValueWidth)
         let expectedLast5HeaderWidth = max(
             StandingsLayout.minimumColumnWidth,
             ceil(

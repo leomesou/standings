@@ -176,10 +176,17 @@ struct StandingsColumnWidths: Equatable, Sendable {
             fittedWidth(for: clubValues, font: bodyFont)
         )
 
-        let commonWidth = fittedWidth(
-            for: columns.filter { $0.widthRole == .common }.map(\.title),
-            font: headerFont
+        let commonColumns = columns.filter { $0.widthRole == .common }
+        let commonHeaderWidth = fittedWidth(for: commonColumns.map(\.title), font: headerFont)
+        let commonValueWidth = fittedWidth(
+            for: commonColumns.flatMap { column in
+                rows.compactMap { row in
+                    row.cells.indices.contains(column.id) ? row.cells[column.id] : nil
+                }
+            },
+            font: bodyFont
         )
+        let commonWidth = max(commonHeaderWidth, commonValueWidth)
 
         let last5Column = columns.first { $0.widthRole == .last5 }
         let last5Width = max(

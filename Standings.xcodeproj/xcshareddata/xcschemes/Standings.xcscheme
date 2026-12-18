@@ -16,8 +16,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "000000000000000100000000"
-               BuildableName = "Tournament Table.app"
-               ReferencedContainer = "container:Tournament Table.xcodeproj">
+               BuildableName = "Standings.app"
+               ReferencedContainer = "container:Standings.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -35,8 +35,8 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "9CE1F8FB30D35CC600162C5A"
-               BuildableName = "TournamentTableUITests.xctest"
-               ReferencedContainer = "container:Tournament Table.xcodeproj">
+               BuildableName = "StandingsUITests.xctest"
+               ReferencedContainer = "container:Standings.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -65,8 +65,8 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "000000000000000100000000"
-            BuildableName = "Tournament Table.app"
-            ReferencedContainer = "container:Tournament Table.xcodeproj">
+            BuildableName = "Standings.app"
+            ReferencedContainer = "container:Standings.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
    </LaunchAction>
@@ -81,16 +81,16 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "000000000000000100000000"
-            BuildableName = "Tournament Table.app"
-            ReferencedContainer = "container:Tournament Table.xcodeproj">
+            BuildableName = "Standings.app"
+            ReferencedContainer = "container:Standings.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "000000000000000100000000"
-            BuildableName = "Tournament Table.app"
-            ReferencedContainer = "container:Tournament Table.xcodeproj">
+            BuildableName = "Standings.app"
+            ReferencedContainer = "container:Standings.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
    </ProfileAction>

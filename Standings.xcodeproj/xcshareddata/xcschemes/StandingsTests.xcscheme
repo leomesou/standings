@@ -19,8 +19,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "9CD0C2AA30D1FF0B001783B5"
-               BuildableName = "TournamentTableTests.xctest"
-               ReferencedContainer = "container:Tournament Table.xcodeproj">
+               BuildableName = "StandingsTests.xctest"
+               BlueprintName = "StandingsTests"
+               ReferencedContainer = "container:Standings.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
